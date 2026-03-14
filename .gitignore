@@ -1,0 +1,7 @@
+.env
+venv/
+
+agent_dev.py
+
+__pycache__/
+*.pyc

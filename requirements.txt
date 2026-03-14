@@ -1,0 +1,18 @@
+# python 3.12.
+
+fastapi==0.115.8
+uvicorn==0.34.0
+python-dotenv==1.0.1
+httpx==0.28.1
+ipython==8.13.2
+
+livekit-agents>=1.4.0
+livekit-plugins-openai>=0.10.0
+livekit-plugins-deepgram>=0.10.0
+livekit-plugins-elevenlabs>=0.10.0
+livekit-plugins-silero>=0.6.0
+livekit-agents[local]
+
+sounddevice 
+soundfile 
+numpy
